@@ -16,7 +16,7 @@ public class deteccionColision : MonoBehaviour
         
     }
     void OnCollisionEnter(Collision col) {
-        if(col.gameObject.CompareTag("Player")) {
+         if(col.gameObject.name == "Caja1") {
             Destroy(col.gameObject);
         }
     }

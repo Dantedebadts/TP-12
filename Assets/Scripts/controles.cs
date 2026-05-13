@@ -4,8 +4,8 @@ using UnityEngine;
 
 public class controles : MonoBehaviour
 {
-    public float derecha = 1f;
-    public float izquierda = -1f;
+    public float derecha = 5f;
+    public float izquierda = -5f;
     // Start is called before the first frame update
     void Start()
     {
